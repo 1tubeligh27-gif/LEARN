@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encryption and Decryption Tool</title>
+    <link rel="stylesheet" href="CLAB.css">
+    
+    </style>
+</head>
+<body>
+
+    
+    <div class="page" id="first-page">
+        <div class="container">
+            <p class="INFO"><strong>Welcome to the Text Encoding & Decoding Tool.</strong> Select an option below to transform your text using Base64, ROT13, Hex, Zlib, or URL encoding. <em>Note: These methods encode and compress text for formatting—do not use them to secure sensitive passwords or confidential data.</em></p>  <div class="card">
+                <h1>Encryption Tools</h1>
+                <p>You can encode your messages here.</p>
+                <p>Encryption is the process of converting readable data (plaintext) into an unreadable, scrambled format (ciphertext) to protect it from unauthorized access. Decryption is the reverse process of converting that unreadable ciphertext back into its original, readable plaintext format.</p>
+                <button id="go-encrypt">Encrypt</button>
+            </div>
+            <div class="card">
+                <h1>Decryption Tools</h1>
+                <p>You can decode your messages here.</p>
+                <p>Decryption is the process of converting scrambled, unreadable data (ciphertext) back into its original, readable format (plaintext) using a cryptographic algorithm and a secret key.</p>
+                <button id="go-decrypt">Decrypt</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="page hidden" id="encryption-page">
+        <button id="enc-back">Back</button>
+        <div class="container">
+
+            <div class="card">
+                <h2>Convert using Base64</h2>
+                <label for="enc-b64-input">Enter the string you want to encrypt:</label>
+                <input type="text" id="enc-b64-input" placeholder="Type your message" required>
+                <button id="enc-b64-btn">Encrypt</button>
+                <p id="enc-b64-output"></p>
+            </div>
+
+            <div class="card">
+                <h2>Convert using codecs</h2>
+                <label for="enc-codec-type">Choose a codec:</label>
+                <select id="enc-codec-type">
+                    <option value="rot13">ROT13</option>
+                    <option value="hex">Hex</option>
+                </select>
+                <label for="enc-codec-input">Enter the string you want to encrypt:</label>
+                <input type="text" id="enc-codec-input" placeholder="Type your message" required>
+                <button id="enc-codec-btn">Encrypt</button>
+                <p id="enc-codec-output"></p>
+            </div>
+
+            <div class="card">
+                <h2>Convert using Zlib</h2>
+                <label for="enc-zlib-input">Enter the string you want to encrypt:</label>
+                <input type="text" id="enc-zlib-input" placeholder="Type your message" required>
+                <button id="enc-zlib-btn">Encrypt</button>
+                <p id="enc-zlib-output"></p>
+            </div>
+
+            <div class="card">
+                <h2>Convert using URL encoding</h2>
+                <label for="enc-url-input">Enter the string you want to encrypt:</label>
+                <input type="text" id="enc-url-input" placeholder="Type your message" required>
+                <button id="enc-url-btn">Encrypt</button>
+                <p id="enc-url-output"></p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="page hidden" id="decryption-page">
+        <button id="dec-back">Back</button>
+        <div class="container">
+
+            <div class="card">
+                <h2>Convert back from Base64</h2>
+                <label for="dec-b64-input">Enter the string you want to decrypt:</label>
+                <input type="text" id="dec-b64-input" placeholder="Paste encoded text" required>
+                <button id="dec-b64-btn">Decrypt</button>
+                <p id="dec-b64-output"></p>
+            </div>
+
+            <div class="card">
+                <h2>Convert back from codecs</h2>
+                <label for="dec-codec-type">Choose a codec:</label>
+                <select id="dec-codec-type">
+                    <option value="rot13">ROT13</option>
+                    <option value="hex">Hex</option>
+                </select>
+                <label for="dec-codec-input">Enter the string you want to decrypt:</label>
+                <input type="text" id="dec-codec-input" placeholder="Paste encoded text" required>
+                <button id="dec-codec-btn">Decrypt</button>
+                <p id="dec-codec-output"></p>
+            </div>
+
+            <div class="card">
+                <h2>Convert back from Zlib</h2>
+                <label for="dec-zlib-input">Enter the string you want to decrypt:</label>
+                <input type="text" id="dec-zlib-input" placeholder="Paste encoded text" required>
+                <button id="dec-zlib-btn">Decrypt</button>
+                <p id="dec-zlib-output"></p>
+            </div>
+
+            <div class="card">
+                <h2>Convert back from URL encoding</h2>
+                <label for="dec-url-input">Enter the string you want to decrypt:</label>
+                <input type="text" id="dec-url-input" placeholder="Paste encoded text" required>
+                <button id="dec-url-btn">Decrypt</button>
+                <p id="dec-url-output"></p>
+            </div>
+
+        </div>
+    </div>
+    <script src="CLAB.js"></script>
+
+</body>
+</html>
